@@ -1,0 +1,62 @@
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Environments
+.env
+.env.*
+.venv/
+venv/
+
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.so
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.pyre/
+
+# Rust
+target/
+
+# Java/Gradle
+.gradle/
+out/
+
+# Logs
+*.log
+logs/
+
+# Coverage
+.coverage
+.nyc_output/
+
+# Caches / temp
+.cache/
+tmp/
+.tmp/
+*.swp
+*.swo
+
